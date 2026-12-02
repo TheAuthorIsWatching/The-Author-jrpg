@@ -6,7 +6,7 @@ The Author is not simply a god, nor merely the strongest being in existence. **T
 
 The Author doesn't need to overpower its enemies—it can **rewrite the reason they were ever capable of challenging it.** It can steal their abilities, erase their advantages, rewrite their origins, change the rules governing them, or simply decide that their victory never happened. Even a character specifically created to counter The Author would only be creating another thing The Author can rewrite. **There is no perfect counter, because The Author can rewrite the concept of a counter.
 
-Across its encounters, The Author has effortlessly overwhelmed entire verses that would normally be considered unimaginably powerful, including **Dragon Ball, Naruto, One Piece, Bleach, Jujutsu Kaisen, Marvel, DC, SCP, and countless other fictional universes and their highest-tier entities.** Entire realities can be reduced to nothing by its will, and even supposedly omnipotent or transcendent beings are still ultimately subject to The Author's authority. Against entire collections of fiction at once, The result remains unchanged.
+Across its encounters, The Author has effortlessly overwhelmed entire verses that would normally be considered unimaginably powerful ** Entire realities can be reduced to nothing by its will, and even supposedly omnipotent or transcendent beings are still ultimately subject to The Author's authority. Against entire collections of fiction at once, The result remains unchanged.
 
 Because The Author doesn't compete with fiction.
 
